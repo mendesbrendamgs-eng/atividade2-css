@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(60, 255, 0);
+    color: rgb(238, 255, 0);
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 70%;
+}
+section{
+    background-color: brown;
+    margin-bottom: 90px;
+    border-radius: 10px;
+}
